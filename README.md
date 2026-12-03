@@ -65,7 +65,7 @@ lunar-space-weathering-analysis/
 ├── README.md
 ├── requirements.txt
 ├── scripts/
-│   ├── stage4_analysis.py
+│   ├── sputtering_analysis.py
 │   └── analyze_three_sg25.py
 ├── data/
 │   ├── source_yields.csv
@@ -82,16 +82,14 @@ lunar-space-weathering-analysis/
 
 ## 3. 运行环境与方法
 
-建议使用 Python 3.10 或更新版本，以及 NumPy、pandas 和 Matplotlib。Windows 用户可在 VS Code 终端安装依赖：
+本项目的Python数据处理，数值计算及科学绘图均在Windows系统下完成，使用Visual Studio Code(VS Code 1.145.2)作为代码编译器：
 
-```powershell
-py -m pip install numpy pandas matplotlib
-```
+在Anaconda的默认base环境中运行及验证
 
 然后在**脚本与对应数据文件位于同一目录**的情况下运行：
 
 ```powershell
-py stage4_analysis.py
+py sputtering_analysis.py
 py analyze_three_sg25.py
 ```
 
