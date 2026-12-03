@@ -40,11 +40,13 @@ $$
 
 使用 NASA PDS/RELAB 数据库的三条反射光谱，分析原始反射率、在 700 nm 归一化后的光谱形状，以及简化颜色比值：
 
-\[
-R_{\mathrm{norm}}(\lambda)=\frac{R(\lambda)}{R(700\,\mathrm{nm})},
-\qquad
+$$
+R_{\mathrm{norm}}(\lambda)=\frac{R(\lambda)}{R(700\,\mathrm{nm})}
+$$
+
+$$
 C=\frac{R(1550\,\mathrm{nm})}{R(700\,\mathrm{nm})}.
-\]
+$$
 
 | 样品 | RELAB 样品编号 | 原始光谱文件 | 文献中的总 Fe 含量 |
 |---|---|---|---|
