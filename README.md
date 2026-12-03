@@ -20,13 +20,17 @@
 
 重新计算 Fe、Si、O 的总溅射产额，并以 Fe₂SiO₄ 初始原子分数归一化，得到元素分馏指数：
 
-\[
-E_i = \frac{Y_i / \sum_j Y_j}{x_i},
-\qquad
+$$
+E_i = \frac{Y_i / \sum_j Y_j}{x_i}
+$$
+
+其中：
+
+$$
 x_{\mathrm{Fe}} = \frac{2}{7},\quad
 x_{\mathrm{Si}} = \frac{1}{7},\quad
 x_{\mathrm O} = \frac{4}{7}.
-\]
+$$
 
 其中，\(Y_i\) 是元素 \(i\) 的溅射产额（atoms/incident ion），\(x_i\) 是其在初始矿物中的原子分数。\(E_i>1\) 表示该元素在**溅射出去的物质中**相对富集；\(E_i<1\) 表示相对不足。该指标**不是**残余表面的直接成分测量，也不能证明 Fe²⁺ 已转化为 Fe⁰。
 
